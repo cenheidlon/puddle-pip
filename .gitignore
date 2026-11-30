@@ -76,6 +76,8 @@ crashlytics-build.properties
 /[Aa]ssets/CodeTodoList*
 /[Aa]ssets/Feel/
 /[Aa]ssets/Feel*
+/[Aa]ssets/Fungus/
+/[Aa]ssets/Fungus*
 /[Aa]ssets/FungusExamples/
 /[Aa]ssets/FungusExamples*
 /[Aa]ssets/Ink/
