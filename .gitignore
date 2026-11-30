@@ -73,16 +73,16 @@ crashlytics-build.properties
 
 # plugins
 /[Aa]ssets/CodeTodoList/
-/[Aa]ssets/CodeTodoList.meta
+/[Aa]ssets/CodeTodoList*
 /[Aa]ssets/Feel/
-/[Aa]ssets/Feel.meta
+/[Aa]ssets/Feel*
 /[Aa]ssets/FungusExamples/
 /[Aa]ssets/FungusExamples*
 /[Aa]ssets/Ink/
-/[Aa]ssets/Ink.meta
+/[Aa]ssets/Ink*
 /[Aa]ssets/InkFungus/
-/[Aa]ssets/InkFungus.meta
+/[Aa]ssets/InkFungus*
 /[Aa]ssets/PlayerPrefsEditor/
-/[Aa]ssets/PlayerPrefsEditor.meta
+/[Aa]ssets/PlayerPrefsEditor*
 /[Aa]ssets/Plugins/
-/[Aa]ssets/Plugins.meta
+/[Aa]ssets/Plugins*
