@@ -88,3 +88,8 @@ crashlytics-build.properties
 /[Aa]ssets/PlayerPrefsEditor*
 /[Aa]ssets/Plugins/
 /[Aa]ssets/Plugins*
+InkSettings.asset
+
+
+# audio
+/[Aa]ssets/puddle pip/audio
